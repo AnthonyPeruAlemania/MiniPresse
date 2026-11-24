@@ -1,0 +1,1272 @@
+{
+    "2": {
+        "machine": "Mini_Presse_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Material",
+        "observation": "Material vergessen einzulegen",
+        "action": "",
+        "last_updated": "2026-10-12T09:57:48",
+        "last_trigger": "manual"
+    },
+    "3": {
+        "machine": "Mini_Presse_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-10-12T10:00:54",
+        "last_trigger": "manual"
+    },
+    "4": {
+        "machine": "Mini_Presse_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-10-12T10:14:48",
+        "last_trigger": "manual"
+    },
+    "5": {
+        "machine": "Mini_Presse_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-10-12T10:20:02",
+        "last_trigger": "new_product"
+    },
+    "6": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-10-12T10:22:31",
+        "last_trigger": "manual"
+    },
+    "7": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-10-12T10:24:01",
+        "last_trigger": "manual"
+    },
+    "8": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-10-12T10:51:28",
+        "last_trigger": "manual"
+    },
+    "9": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "Werkzeug neu gerüstet, Schließhähe über Passcheiben eingestellt",
+        "last_updated": "2026-10-12T10:53:57",
+        "last_trigger": "manual"
+    },
+    "10": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-10-12T10:55:48",
+        "last_trigger": "manual"
+    },
+    "11": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-10-12T11:00:53",
+        "last_trigger": "manual"
+    },
+    "12": {
+        "machine": "Mini_Presse_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "Kraftverlauf nicht aufgezeichnet",
+        "action": "",
+        "last_updated": "2026-11-04T09:24:21",
+        "last_trigger": "manual"
+    },
+    "13": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-05T08:57:04",
+        "last_trigger": "manual"
+    },
+    "14": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-05T09:16:03",
+        "last_trigger": "manual"
+    },
+    "15": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "Bedienerfehler: Ronde zu weit vorne",
+        "action": "",
+        "last_updated": "2026-11-05T09:25:32",
+        "last_trigger": "manual"
+    },
+    "16": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "Blech war vorher schon mal verformt",
+        "action": "",
+        "last_updated": "2026-11-05T09:52:10",
+        "last_trigger": "manual"
+    },
+    "17": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "Ronde vorher schon verbogen, aber außermittig",
+        "action": "",
+        "last_updated": "2026-11-05T09:54:56",
+        "last_trigger": "manual"
+    },
+    "18": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "vorgebogenes teil",
+        "action": "",
+        "last_updated": "2026-11-05T09:58:46",
+        "last_trigger": "manual"
+    },
+    "19": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-05T15:04:02",
+        "last_trigger": "manual"
+    },
+    "20": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-05T15:11:29",
+        "last_trigger": "new_product"
+    },
+    "21": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T09:39:46",
+        "last_trigger": "manual"
+    },
+    "22": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T09:44:10",
+        "last_trigger": "manual"
+    },
+    "23": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T09:49:56",
+        "last_trigger": "manual"
+    },
+    "24": {
+        "machine": "Mini_Presse_160_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T09:54:22",
+        "last_trigger": "manual"
+    },
+    "25": {
+        "machine": "Mini_Presse_160_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:06:42",
+        "last_trigger": "manual"
+    },
+    "26": {
+        "machine": "Mini_Presse_160_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T09:56:21",
+        "last_trigger": "manual"
+    },
+    "27": {
+        "machine": "Mini_Presse_160_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T09:58:12",
+        "last_trigger": "new_product"
+    },
+    "28": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:02:10",
+        "last_trigger": "manual"
+    },
+    "29": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:04:03",
+        "last_trigger": "manual"
+    },
+    "30": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:04:31",
+        "last_trigger": "manual"
+    },
+    "31": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:05:45",
+        "last_trigger": "manual"
+    },
+    "32": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:07:29",
+        "last_trigger": "manual"
+    },
+    "33": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:08:41",
+        "last_trigger": "manual"
+    },
+    "34": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:09:55",
+        "last_trigger": "manual"
+    },
+    "35": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:11:25",
+        "last_trigger": "manual"
+    },
+    "36": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:12:36",
+        "last_trigger": "manual"
+    },
+    "37": {
+        "machine": "Mini_Presse_161_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:13:48",
+        "last_trigger": "manual"
+    },
+    "38": {
+        "machine": "Mini_Presse_161_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:15:06",
+        "last_trigger": "manual"
+    },
+    "39": {
+        "machine": "Mini_Presse_161_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:17:22",
+        "last_trigger": "manual"
+    },
+    "40": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:18:52",
+        "last_trigger": "manual"
+    },
+    "41": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:20:09",
+        "last_trigger": "manual"
+    },
+    "42": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:21:24",
+        "last_trigger": "manual"
+    },
+    "43": {
+        "machine": "Mini_Presse_161_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:24:36",
+        "last_trigger": "manual"
+    },
+    "44": {
+        "machine": "Mini_Presse_161_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:25:39",
+        "last_trigger": "manual"
+    },
+    "45": {
+        "machine": "Mini_Presse_161_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:26:52",
+        "last_trigger": "manual"
+    },
+    "46": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:28:06",
+        "last_trigger": "manual"
+    },
+    "47": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:29:10",
+        "last_trigger": "manual"
+    },
+    "48": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:30:17",
+        "last_trigger": "manual"
+    },
+    "49": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:32:12",
+        "last_trigger": "manual"
+    },
+    "50": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:33:26",
+        "last_trigger": "manual"
+    },
+    "51": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:34:40",
+        "last_trigger": "manual"
+    },
+    "52": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:35:57",
+        "last_trigger": "manual"
+    },
+    "53": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:37:35",
+        "last_trigger": "manual"
+    },
+    "54": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:38:29",
+        "last_trigger": "manual"
+    },
+    "55": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:39:18",
+        "last_trigger": "manual"
+    },
+    "56": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:40:15",
+        "last_trigger": "manual"
+    },
+    "57": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:42:56",
+        "last_trigger": "manual"
+    },
+    "58": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:55:47",
+        "last_trigger": "manual"
+    },
+    "59": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:57:16",
+        "last_trigger": "manual"
+    },
+    "60": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:58:31",
+        "last_trigger": "manual"
+    },
+    "61": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "Alu_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T10:59:48",
+        "last_trigger": "manual"
+    },
+    "62": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:01:24",
+        "last_trigger": "manual"
+    },
+    "63": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:02:26",
+        "last_trigger": "manual"
+    },
+    "64": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:03:43",
+        "last_trigger": "manual"
+    },
+    "65": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:04:51",
+        "last_trigger": "manual"
+    },
+    "66": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:06:06",
+        "last_trigger": "manual"
+    },
+    "67": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:07:27",
+        "last_trigger": "manual"
+    },
+    "68": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:08:30",
+        "last_trigger": "manual"
+    },
+    "69": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:10:00",
+        "last_trigger": "manual"
+    },
+    "70": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:11:18",
+        "last_trigger": "manual"
+    },
+    "71": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:12:24",
+        "last_trigger": "manual"
+    },
+    "72": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:13:53",
+        "last_trigger": "manual"
+    },
+    "73": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC04_1mm_C1",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:14:45",
+        "last_trigger": "manual"
+    },
+    "74": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:17:25",
+        "last_trigger": "manual"
+    },
+    "75": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:18:25",
+        "last_trigger": "manual"
+    },
+    "76": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:19:01",
+        "last_trigger": "manual"
+    },
+    "77": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:19:41",
+        "last_trigger": "manual"
+    },
+    "78": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:20:19",
+        "last_trigger": "manual"
+    },
+    "79": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:21:06",
+        "last_trigger": "manual"
+    },
+    "80": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:21:51",
+        "last_trigger": "manual"
+    },
+    "81": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:22:45",
+        "last_trigger": "manual"
+    },
+    "82": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:23:52",
+        "last_trigger": "manual"
+    },
+    "83": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:24:32",
+        "last_trigger": "manual"
+    },
+    "84": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:25:53",
+        "last_trigger": "manual"
+    },
+    "85": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:26:34",
+        "last_trigger": "manual"
+    },
+    "86": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:27:29",
+        "last_trigger": "manual"
+    },
+    "87": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:28:06",
+        "last_trigger": "manual"
+    },
+    "88": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:28:50",
+        "last_trigger": "manual"
+    },
+    "89": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:29:27",
+        "last_trigger": "manual"
+    },
+    "90": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:30:03",
+        "last_trigger": "manual"
+    },
+    "91": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:30:49",
+        "last_trigger": "manual"
+    },
+    "92": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:31:34",
+        "last_trigger": "manual"
+    },
+    "93": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:33:38",
+        "last_trigger": "manual"
+    },
+    "94": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:34:46",
+        "last_trigger": "manual"
+    },
+    "95": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:35:29",
+        "last_trigger": "manual"
+    },
+    "96": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:36:02",
+        "last_trigger": "manual"
+    },
+    "97": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:36:41",
+        "last_trigger": "manual"
+    },
+    "98": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:37:30",
+        "last_trigger": "manual"
+    },
+    "99": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:38:11",
+        "last_trigger": "manual"
+    },
+    "100": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Kein_Fehler",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T11:38:48",
+        "last_trigger": "manual"
+    },
+    "101": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:12:38",
+        "last_trigger": "manual"
+    },
+    "102": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:12:45",
+        "last_trigger": "manual"
+    },
+    "103": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:12:52",
+        "last_trigger": "manual"
+    },
+    "104": {
+        "machine": "Mini_Presse_160_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:12:57",
+        "last_trigger": "manual"
+    },
+    "105": {
+        "machine": "Mini_Presse_160_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:03",
+        "last_trigger": "manual"
+    },
+    "106": {
+        "machine": "Mini_Presse_160_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:11",
+        "last_trigger": "manual"
+    },
+    "107": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:17",
+        "last_trigger": "manual"
+    },
+    "108": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:25",
+        "last_trigger": "manual"
+    },
+    "109": {
+        "machine": "Mini_Presse_160_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:33",
+        "last_trigger": "manual"
+    },
+    "110": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:41",
+        "last_trigger": "manual"
+    },
+    "111": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:47",
+        "last_trigger": "manual"
+    },
+    "112": {
+        "machine": "Mini_Presse_160_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:53",
+        "last_trigger": "manual"
+    },
+    "113": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:13:58",
+        "last_trigger": "manual"
+    },
+    "114": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:04",
+        "last_trigger": "manual"
+    },
+    "115": {
+        "machine": "Mini_Presse_161Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:09",
+        "last_trigger": "manual"
+    },
+    "116": {
+        "machine": "Mini_Presse_161_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:13",
+        "last_trigger": "manual"
+    },
+    "117": {
+        "machine": "Mini_Presse_161_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:19",
+        "last_trigger": "manual"
+    },
+    "118": {
+        "machine": "Mini_Presse_161_25Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:24",
+        "last_trigger": "manual"
+    },
+    "119": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:29",
+        "last_trigger": "manual"
+    },
+    "120": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:36",
+        "last_trigger": "manual"
+    },
+    "121": {
+        "machine": "Mini_Presse_161_5Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:43",
+        "last_trigger": "manual"
+    },
+    "122": {
+        "machine": "Mini_Presse_161_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:49",
+        "last_trigger": "manual"
+    },
+    "123": {
+        "machine": "Mini_Presse_161_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:14:55",
+        "last_trigger": "manual"
+    },
+    "124": {
+        "machine": "Mini_Presse_161_75Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:15:00",
+        "last_trigger": "manual"
+    },
+    "125": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:15:06",
+        "last_trigger": "manual"
+    },
+    "126": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:15:12",
+        "last_trigger": "manual"
+    },
+    "127": {
+        "machine": "Mini_Presse_162Tiefe",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:15:19",
+        "last_trigger": "manual"
+    },
+    "128": {
+        "machine": "Mini_Presse_160Tiefe_ref",
+        "tool": "Biegewerkzeug_ref",
+        "material": "DC01_1mm_C2",
+        "operator_error": "Vorgebogenes_Material",
+        "observation": "",
+        "action": "",
+        "last_updated": "2026-11-10T13:19:25",
+        "last_trigger": "manual"
+    }
+}

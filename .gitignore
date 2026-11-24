@@ -1,0 +1,78 @@
+# Git metadata
+.git/
+
+# Keep the repository limited to source and documentation files
+*
+!*/
+
+!.gitignore
+!*.py
+!*.ipynb
+!*.md
+!*.json
+!*.yaml
+!*.yml
+!pyproject.toml
+
+# Python environments and caches
+.venv/
+venv/
+env/
+.env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual-environment and package artifacts
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Experimental/process data and generated results
+/Auswertung/
+/Prozessdaten/
+/Qualitaetsdaten/
+/models/Results/
+
+# Tabular, binary and acquisition data
+*.txt
+*.csv
+*.tdms
+*.mat
+*.dat
+*.tsv
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.sav
+*.h5
+*.hdf5
+*.fit
+*.fits
+!requirements.txt
+
+# Archives and model binaries
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.gz
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# IDE, editor and operating-system files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
