@@ -24,12 +24,11 @@ class Material(BaseModel):
         yaml_path: Path = DAQ.PATH_DB
         / "Metadaten/Entitäten/Materialien.yaml",
     ):
-        with open(yaml_path, "r", encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+        data = DAQ.load_yaml_config(yaml_path)
         try:
             config = data[config_id]
-        except KeyError:
-            raise ValueError(f"Konfiguration '{config_id}' nicht gefunden")
+        except KeyError as exc:
+            raise ValueError(f"Konfiguration '{config_id}' nicht gefunden") from exc
 
         return cls(config_id=config_id, **config)
 
@@ -51,14 +50,15 @@ class Machine(BaseModel):
         yaml_path: Path = DAQ.PATH_DB
         / "Metadaten/Entitäten/Maschinen.yaml",
     ):
-        with open(yaml_path, "r", encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+        data = DAQ.load_yaml_config(yaml_path)
         try:
             config = data[config_id]
-        except KeyError:
-            raise ValueError(f"Konfiguration '{config_id}' nicht gefunden")
+        except KeyError as exc:
+            raise ValueError(f"Konfiguration '{config_id}' nicht gefunden") from exc
 
-        return cls(config_id=config_id, **config)
+        return cls(name=config["name"], OT=float(config["OT"]), UT=float(config["UT"]),
+                   velocity=int(config["velocity"]), acceleration=int(config["acceleration"]),
+                   info=config["info"])
 
 
 class Tool(BaseModel):
@@ -80,12 +80,11 @@ class Error(BaseModel):
         yaml_path: Path = DAQ.PATH_DB
         / "Metadaten/Entitäten/Bedienfehler.yaml",
     ):
-        with open(yaml_path, "r", encoding="utf-8") as f:
-            data = yaml.safe_load(f)
+        data = DAQ.load_yaml_config(yaml_path)
         try:
             config = data[config_id]
-        except KeyError:
-            raise ValueError(f"Konfiguration '{config_id}' nicht gefunden")
+        except KeyError as exc:
+            raise ValueError(f"Konfiguration '{config_id}' nicht gefunden") from exc
 
         return cls(config_id=config_id, **config)
 

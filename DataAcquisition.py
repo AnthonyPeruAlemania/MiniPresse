@@ -7,6 +7,7 @@ import glob
 import cv2
 import json
 from pathlib import Path
+from functools import lru_cache
 
 ######### Konfiguration #########
 
@@ -38,6 +39,24 @@ PATH_QUALITY = PATH_DB / "Qualitaetsdaten" / "Qualitaetsdaten.txt"
 PATH_IMAGES = PATH_DB / "Qualitaetsdaten" / "Bilder"
 
 import models
+
+
+@lru_cache(maxsize=1)
+def get_parts_metadata() -> dict:
+    """Carga una sola vez los metadatos de las piezas."""
+    with open(PATH_CONFIG_JSON, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+@lru_cache(maxsize=None)
+def load_yaml_config(yaml_path: str | Path) -> dict:
+    """Carga una sola vez cada archivo YAML de configuración."""
+    import yaml
+
+    path = Path(yaml_path)
+    with path.open("r", encoding="utf-8") as f:
+        data = yaml.safe_load(f)
+    return data or {}
 
 
 def extract_id_of_file_name(file_name: str) -> int:
@@ -97,6 +116,32 @@ def read_press_data(path: str | Path, ID: int) -> pd.DataFrame:
     else:
         print(f"Not found {file_name}")
         return None
+
+
+def read_raw_data(
+    ID: int,
+    start_idx: int = 0,
+    end_idx: int | None = None,
+) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Lee y corta tiempo, fuerza y posición con exactamente los mismos índices."""
+    df = read_press_data(PATH_force_signals, ID)
+    if df is None:
+        raise FileNotFoundError(f"No existen datos de proceso para ID {ID}")
+
+    required = {"Time", "Force", "Position"}
+    missing = required.difference(df.columns)
+    if missing:
+        raise ValueError(f"Faltan columnas en los datos de ID {ID}: {sorted(missing)}")
+
+    start = max(0, int(start_idx))
+    stop = len(df) if end_idx is None else min(len(df), int(end_idx))
+    if start > stop:
+        raise ValueError("start_idx debe ser menor o igual que end_idx")
+
+    t_arr = df["Time"].to_numpy()[start:stop]
+    F_arr = pd.to_numeric(df["Force"], errors="coerce").to_numpy()[start:stop]
+    s_arr = pd.to_numeric(df["Position"], errors="coerce").to_numpy()[start:stop]
+    return t_arr, F_arr, s_arr
 
 
 def komma_2_punkt(file_path: str):
@@ -188,9 +233,7 @@ class Bauteil:
         """
         OT,UT,Velocity,...
         """
-        with open(PATH_CONFIG_JSON, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
+        data = get_parts_metadata()
         machine_link = data[str(self.ID)]["machine"]
         return models.Machine.from_config(machine_link)
 
@@ -199,9 +242,7 @@ class Bauteil:
         """
         OT,UT,Velocity,...
         """
-        with open(PATH_CONFIG_JSON, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
+        data = get_parts_metadata()
         machine_link = data[str(self.ID)]["material"]
         return models.Material.from_config(machine_link)
 
@@ -219,23 +260,17 @@ class Bauteil:
     @property
     def error(self):
         """Lädt Actions bei Bauteil ID aus Dokumentation"""
-        with open(PATH_CONFIG_JSON, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
+        data = get_parts_metadata()
         return data[str(self.ID)]["operator_error"]
 
     @property
     def actions(self):
         """Lädt Actions bei Bauteil ID aus Dokumentation"""
-        with open(PATH_CONFIG_JSON, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
+        data = get_parts_metadata()
         return data[str(self.ID)]["action"]
 
     @property
     def observations(self):
         """Lädt Actions bei Bauteil ID aus Dokumentation"""
-        with open(PATH_CONFIG_JSON, "r", encoding="utf-8") as f:
-            data = json.load(f)
-
+        data = get_parts_metadata()
         return data[str(self.ID)]["observation"]
