@@ -1,12 +1,10 @@
-Mini_Presse_160Tiefe_ref: &Mini_Presse_160Tiefe_ref
+Mini_Presse_160Tiefe_ref:
   name: "Mini-Presse"
   OT: 200 # Pos
   UT: 160 # mm
   velocity: 700 #
   acceleration: 100 #
   info: ""
-
-Mini_Presse_ref: *Mini_Presse_160Tiefe_ref
 
 Mini_Presse_160_25Tiefe:
   name: "Mini-Presse"

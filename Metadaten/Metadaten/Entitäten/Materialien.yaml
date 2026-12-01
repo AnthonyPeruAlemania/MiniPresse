@@ -1,0 +1,23 @@
+DC04_1mm_C1:
+  material: "DC04"
+  thickness: 0.5 #mm
+  strain: 270 #GPa
+  info: ""
+
+Alu_1mm_C1:
+  material: "Alu"
+  thickness: 0.5 #mm
+  strain: 80 #GPa
+  info: ""
+
+DC01_1mm_C1:
+  material: "DC01"
+  thickness: 0.5 #mm
+  strain: 270 #GPa
+  info: ""
+
+DC01_1mm_C2:
+  material: "DC01"
+  thickness: 0.5 #mm
+  strain: 270 #GPa
+  info: "2. Kiste"

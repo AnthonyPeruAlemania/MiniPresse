@@ -1,0 +1,8 @@
+Kein_Fehler:
+  - description: "Korrekte Bedienung und Bestückung"
+
+Vorgebogenes_Material:
+  - description: "Material war bereits vorgebogen (gerade gebogen)"
+
+Kein_Material:
+  - description: "Kein Material eingelegt"

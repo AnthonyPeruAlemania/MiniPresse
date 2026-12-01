@@ -1,0 +1,90 @@
+Mini_Presse_160Tiefe_ref:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 160 # mm
+  velocity: 700 #
+  acceleration: 100 #
+  info: ""
+
+Mini_Presse_160_25Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 160.25 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+Mini_Presse_160_5Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 160.5 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+Mini_Presse_160_75Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 160.75 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+Mini_Presse_161Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 161 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+Mini_Presse_161_25Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 161.25 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+Mini_Presse_161_5Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 161.5 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+Mini_Presse_161_75Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 161.75 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+Mini_Presse_162Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 162 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+Mini_Presse_162_5Tiefe:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 162.5 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: ""
+
+
+
+
+Mini_Presse_Verschleiss:
+  name: "Mini-Presse"
+  OT: 200 # Pos
+  UT: 160 # mm
+  velocity: 70 #
+  acceleration: 30 #
+  info: "Kraftnebenschluss für Verschleissimulation"

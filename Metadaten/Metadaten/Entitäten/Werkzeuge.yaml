@@ -1,0 +1,17 @@
+Biegewerkzeug_ref:
+  - Komponenten:
+    - Gesenk_1:
+      - material: "PLA"
+      - Winkel: 90 #°
+      - Tiefe: 30 # mm
+      - Radius: 1 #mm
+    - Stempel_1:
+      - material: "PLA"
+      - Winkel: 90 #°
+      - Tiefe: 30 # mm
+      - Radius: 1 #mm
+  - Sensorik:
+    - Kraftsenor_1:
+      - typ: "idxyz"
+      - max_kraft: 5000 # Newton
+  - info: "Erweitere Infos"
